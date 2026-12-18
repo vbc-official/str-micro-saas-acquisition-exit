@@ -1,0 +1,17 @@
+{
+  "name": "str-micro-saas-acquisition-exit",
+  "displayName": "Preparing a Micro-SaaS or Bootstrapped Business for Acquisition (Chuẩn bị doanh nghiệp Micro-SaaS hoặc tự lực sẵn sàng cho thương vụ M&A)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/str-micro-saas-acquisition-exit",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Preparing a Micro-SaaS or Bootstrapped Business for Acquisition | Chuẩn bị doanh nghiệp Micro-SaaS hoặc tự lực sẵn sàng cho thương vụ M&A - Hoàn thiện doanh nghiệp SaaS tự lực",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply str-micro-saas-acquisition-exit (Chuẩn bị doanh nghiệp Micro-SaaS hoặc tự lực sẵn sàng cho thương vụ M&A) to my current task",
+    "Validate inputs and checklist for str-micro-saas-acquisition-exit"
+  ]
+}
